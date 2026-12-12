@@ -14,16 +14,16 @@
                                }
                },
     "latest":  {
-                   "version":  "0.3.38",
+                   "version":  "0.3.39",
                    "notes":  "Minor backend changes and fixes.",
-                   "date":  "2026-12-11T16:36:45Z",
+                   "date":  "2026-12-12T18:53:45Z",
                    "windows":  {
-                                   "url":  "https://github.com/omer-bagdatli/pimax-support-system-updates/releases/download/v0.3.38/PimaxSupportSystem_Setup_v0.3.38.exe",
-                                   "sha256":  "38678b2d15df75a06ce5daccc0d7a564e7856a571afced411b4cc810a8ad83ca"
+                                   "url":  "https://github.com/omer-bagdatli/pimax-support-system-updates/releases/download/v0.3.39/PimaxSupportSystem_Setup_v0.3.39.exe",
+                                   "sha256":  "27ea3389332f496c604f165037d71e52a7e2dfcbca24b7abf007aeefb6031411"
                                },
                    "android":  {
-                                   "url":  "https://github.com/omer-bagdatli/pimax-support-system-updates/releases/download/v0.3.38/PimaxSupportSystem_v0.3.38.apk",
-                                   "sha256":  "15891a17cc66039b4778dd5fd606b4e79c1bf06249d28d0ecf0ef57d4c87d04f"
+                                   "url":  "https://github.com/omer-bagdatli/pimax-support-system-updates/releases/download/v0.3.39/PimaxSupportSystem_v0.3.39.apk",
+                                   "sha256":  "19800547d1a20d3c914a27e349e9d33b33f3d26567d1302543366479157e202d"
                                }
                },
     "releases":  {
@@ -1741,6 +1741,19 @@
                                     "android":  {
                                                     "url":  "https://github.com/omer-bagdatli/pimax-support-system-updates/releases/download/v0.3.38/PimaxSupportSystem_v0.3.38.apk",
                                                     "sha256":  "15891a17cc66039b4778dd5fd606b4e79c1bf06249d28d0ecf0ef57d4c87d04f"
+                                                }
+                                },
+                     "0.3.39":  {
+                                    "version":  "0.3.39",
+                                    "notes":  "Minor backend changes and fixes.",
+                                    "date":  "2026-12-12T18:53:45Z",
+                                    "windows":  {
+                                                    "url":  "https://github.com/omer-bagdatli/pimax-support-system-updates/releases/download/v0.3.39/PimaxSupportSystem_Setup_v0.3.39.exe",
+                                                    "sha256":  "27ea3389332f496c604f165037d71e52a7e2dfcbca24b7abf007aeefb6031411"
+                                                },
+                                    "android":  {
+                                                    "url":  "https://github.com/omer-bagdatli/pimax-support-system-updates/releases/download/v0.3.39/PimaxSupportSystem_v0.3.39.apk",
+                                                    "sha256":  "19800547d1a20d3c914a27e349e9d33b33f3d26567d1302543366479157e202d"
                                                 }
                                 }
                  }
